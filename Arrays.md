@@ -83,10 +83,11 @@ namespace RecorrerArray
 
 ### Bucle *foreach*
 
-En el caso de los arrays o las listas, podemos utilizar este loop para obtener todos los valores del array o bien para asignarles los valores.
-
-Partiendo del siguiente array:
+Hay una forma más breve y sencilla de crear un bucle, y es utilizando **foreach** (para cada) o *for mejorado*.
 
 ```c#
-int[] numeros = new int[10];
+            foreach(int k in numeros)
+            {
+                Console.WriteLine("El valor del índice {0} es {1}", k, numeros[k]);
+            }
 ```
