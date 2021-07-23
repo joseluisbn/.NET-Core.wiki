@@ -42,3 +42,51 @@ alumno [1] = "Antonio";
 ```
 
 Hay que tener en cuenta que el índice siempre empieza por 0.
+
+### Recorriendo un array:
+
+```c#
+using System;
+
+namespace RecorrerArray
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            //Partiendo del siguiente array
+
+            int[] numeros = new int[10];
+
+            //Vamos a asignarle valores e imprimirlos (necesitaremos recorrer dos veces el array con dos for
+            //Utilizamos el método Length para no "salirnos" de la matriz
+
+            //Asignamos valores:
+
+            for (int i = 0; i < numeros.Length; i++)
+            {
+                numeros[i] = i;
+            }
+
+            //Imprimimos:
+
+            for(int j=0; j < numeros.Length; j++)
+            {
+                Console.WriteLine("El valor del índice {0} es {1}", j, numeros[j]);
+            }
+
+            Console.ReadKey();
+        }
+    }
+}
+```
+
+### Bucle *foreach*
+
+En el caso de los arrays o las listas, podemos utilizar este loop para obtener todos los valores del array o bien para asignarles los valores.
+
+Partiendo del siguiente array:
+
+```c#
+int[] numeros = new int[10];
+```
