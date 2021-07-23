@@ -91,3 +91,5 @@ Hay una forma más breve y sencilla de crear un bucle, y es utilizando **foreach
                 Console.WriteLine("El valor del índice {0} es {1}", k, numeros[k]);
             }
 ```
+
+Como vemos, foreach es mucho más eficiente que for para recorrer un array, ya que no tenemos establecer los límites (dónde comienza, dónde termina, el incremento).
